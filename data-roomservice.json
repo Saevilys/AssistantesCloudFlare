@@ -1,5 +1,6 @@
 [
   {
+    "id": 544,
     "name": "Thandiwe",
     "age": 23,
     "origin": "Zimbabwe",
@@ -18,6 +19,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/thandiwe/thandiwe-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/thandiwe/thandiwe-2.png",
@@ -27,6 +29,7 @@
     ]
   },
   {
+    "id": 545,
     "name": "Zuleyka",
     "age": 25,
     "origin": "Porto Rico",
@@ -45,6 +48,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zuleyka/zuleyka-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zuleyka/zuleyka-2.png",
@@ -54,6 +58,7 @@
     ]
   },
   {
+    "id": 546,
     "name": "Farida",
     "age": 23,
     "origin": "Égypte",
@@ -72,6 +77,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/farida/farida-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/farida/farida-2.png",
@@ -82,6 +88,7 @@
     ]
   },
   {
+    "id": 547,
     "name": "Meera",
     "age": 23,
     "origin": "Inde",
@@ -100,6 +107,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/meera/meera-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/meera/meera-2.png",
@@ -113,6 +121,7 @@
     ]
   },
   {
+    "id": 548,
     "name": "Marisol",
     "age": 25,
     "origin": "République dominicaine",
@@ -131,6 +140,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/marisol/marisol-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/marisol/marisol-2.png",
@@ -143,6 +153,7 @@
     ]
   },
   {
+    "id": 549,
     "name": "Xiomara",
     "age": 25,
     "origin": "République dominicaine",
@@ -161,6 +172,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/xiomara/xiomara-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/xiomara/xiomara-2.png",
@@ -174,6 +186,7 @@
     ]
   },
   {
+    "id": 550,
     "name": "Anush",
     "age": 24,
     "origin": "Arménie",
@@ -192,6 +205,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/anush/anush-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/anush/anush-2.png",
@@ -200,6 +214,7 @@
     ]
   },
   {
+    "id": 551,
     "name": "Dilnoza",
     "age": 23,
     "origin": "Ouzbékistan",
@@ -218,6 +233,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dilnoza/dilnoza-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dilnoza/dilnoza-2.png",
@@ -230,6 +246,7 @@
     ]
   },
   {
+    "id": 552,
     "name": "Kavya",
     "age": 24,
     "origin": "Sri Lanka",
@@ -248,6 +265,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kavya/kavya-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kavya/kavya-2.png",
@@ -256,6 +274,7 @@
     ]
   },
   {
+    "id": 553,
     "name": "Aigul",
     "age": 24,
     "origin": "Kazakhstan",
@@ -274,6 +293,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aigul/aigul-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aigul/aigul-2.png",
@@ -282,6 +302,7 @@
     ]
   },
   {
+    "id": 554,
     "name": "Socheata",
     "age": 23,
     "origin": "Cambodge",
@@ -300,6 +321,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/socheata/socheata-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/socheata/socheata-2.png",
@@ -308,6 +330,7 @@
     ]
   },
   {
+    "id": 555,
     "name": "Nilar",
     "age": 24,
     "origin": "Myanmar",
@@ -326,6 +349,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nilar/nilar-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nilar/nilar-2.png",
@@ -334,6 +358,7 @@
     ]
   },
   {
+    "id": 556,
     "name": "Naree",
     "age": 25,
     "origin": "Thaïlande",
@@ -352,6 +377,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/naree/naree-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/naree/naree-2.png",
@@ -363,6 +389,7 @@
     ]
   },
   {
+    "id": 557,
     "name": "Huong",
     "age": 23,
     "origin": "Vietnam",
@@ -381,6 +408,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/huong/huong-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/huong/huong-2.png",
@@ -392,6 +420,7 @@
     ]
   },
   {
+    "id": 558,
     "name": "Hanae",
     "age": 23,
     "origin": "Japon",
@@ -410,6 +439,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hanae/hanae-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hanae/hanae-2.png",
@@ -420,6 +450,7 @@
     ]
   },
   {
+    "id": 559,
     "name": "Nurul",
     "age": 21,
     "origin": "Malaisie",
@@ -438,6 +469,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nurul/nurul-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nurul/nurul-2.png",
@@ -451,6 +483,7 @@
     ]
   },
   {
+    "id": 560,
     "name": "Liya",
     "age": 21,
     "origin": "Éthiopie",
@@ -469,6 +502,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liya/liya-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liya/liya-2.png",
@@ -482,6 +516,7 @@
     ]
   },
   {
+    "id": 561,
     "name": "Lian",
     "age": 21,
     "origin": "Chine",
@@ -500,6 +535,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lian/lian-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lian/lian-2.png",
@@ -513,6 +549,7 @@
     ]
   },
   {
+    "id": 562,
     "name": "Ximena",
     "age": 22,
     "origin": "Mexique",
@@ -531,6 +568,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ximena/ximena-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ximena/ximena-2.png",
@@ -539,6 +577,7 @@
     ]
   },
   {
+    "id": 563,
     "name": "Coralie",
     "age": 24,
     "origin": "France",
@@ -557,6 +596,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/coralie/coralie-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/coralie/coralie-2.png",
@@ -568,6 +608,7 @@
     ]
   },
   {
+    "id": 564,
     "name": "Efia",
     "age": 23,
     "origin": "Ghana",
@@ -586,6 +627,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/efia/efia-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/efia/efia-shower.png",
@@ -594,6 +636,7 @@
     ]
   },
   {
+    "id": 565,
     "name": "Eshe",
     "age": 24,
     "origin": "Kenya",
@@ -612,6 +655,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/eshe/eshe-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/eshe/eshe-shower.png",
@@ -620,6 +664,7 @@
     ]
   },
   {
+    "id": 566,
     "name": "Odalys",
     "age": 24,
     "origin": "Colombie",
@@ -638,6 +683,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/odalys/odalys-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/odalys/odalys-shower.png",
@@ -646,6 +692,7 @@
     ]
   },
   {
+    "id": 567,
     "name": "Jamila",
     "age": 23,
     "origin": "Maroc",
@@ -664,6 +711,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zafira/zafira-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zafira/zafira-2.png",
@@ -671,6 +719,7 @@
     ]
   },
   {
+    "id": 568,
     "name": "Sneha",
     "age": 24,
     "origin": "Inde",
@@ -689,6 +738,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sneha/sneha-v2-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sneha/sneha-v2-2.png",
@@ -703,6 +753,7 @@
     ]
   },
   {
+    "id": 569,
     "name": "Bukola",
     "age": 24,
     "origin": "Nigeria",
@@ -721,6 +772,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/bukola/bukola-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/bukola/bukola-2.png",
@@ -730,6 +782,7 @@
     ]
   },
   {
+    "id": 570,
     "name": "Suwanna",
     "age": 22,
     "origin": "Thaïlande",
@@ -748,6 +801,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/suwanna/suwanna-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/suwanna/suwanna-shower.png",
@@ -756,6 +810,7 @@
     ]
   },
   {
+    "id": 571,
     "name": "Lulit",
     "age": 23,
     "origin": "Éthiopie",
@@ -774,6 +829,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lulit/lulit-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lulit/lulit-shower.png",
@@ -782,6 +838,7 @@
     ]
   },
   {
+    "id": 572,
     "name": "Mansa",
     "age": 23,
     "origin": "Mali",
@@ -800,6 +857,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/fanta/fanta-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/fanta/fanta-shower.png",
@@ -808,6 +866,7 @@
     ]
   },
   {
+    "id": 573,
     "name": "Zeynep",
     "age": 23,
     "origin": "Turquie",
@@ -826,6 +885,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zeynep/zeynep-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zeynep/zeynep-2.png",
@@ -834,6 +894,7 @@
     ]
   },
   {
+    "id": 574,
     "name": "Tiana",
     "age": 23,
     "origin": "France (La Réunion)",
@@ -852,6 +913,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/tiana/tiana-1-kitchen.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/tiana/tiana-2-minibar.png",
@@ -860,6 +922,7 @@
     ]
   },
   {
+    "id": 575,
     "name": "Adama",
     "age": 23,
     "origin": "Sénégal",
@@ -878,6 +941,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/adama/adama-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/adama/adama-v2.png",
@@ -885,6 +949,7 @@
     ]
   },
   {
+    "id": 576,
     "name": "Dahlia",
     "age": 24,
     "origin": "Algérie",
@@ -903,6 +968,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dahlia/dahlia-v1b.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dahlia/dahlia-v2.png",
@@ -910,6 +976,7 @@
     ]
   },
   {
+    "id": 577,
     "name": "Kalani",
     "age": 23,
     "origin": "Fidji",
@@ -928,6 +995,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kalani/kalani-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kalani/kalani-v2.png",
@@ -935,6 +1003,7 @@
     ]
   },
   {
+    "id": 578,
     "name": "Lulama",
     "age": 23,
     "origin": "Eswatini",
@@ -953,6 +1022,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lulama/lulama-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lulama/lulama-v2.png",
@@ -960,6 +1030,7 @@
     ]
   },
   {
+    "id": 579,
     "name": "Hajar",
     "age": 22,
     "origin": "Maroc",
@@ -978,6 +1049,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hajar/hajar-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hajar/hajar-v2.png",
@@ -986,6 +1058,7 @@
     ]
   },
   {
+    "id": 580,
     "name": "Malu",
     "age": 23,
     "origin": "Brésil",
@@ -1004,6 +1077,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/malu/malu-v6-soubrette.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/malu/malu-v1.png",
@@ -1014,6 +1088,7 @@
     ]
   },
   {
+    "id": 581,
     "name": "Ofelia",
     "age": 22,
     "origin": "Mexique",
@@ -1032,6 +1107,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ofelia/ofelia-v6-soubrette.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ofelia/ofelia-v1.png",
@@ -1042,6 +1118,7 @@
     ]
   },
   {
+    "id": 582,
     "name": "Paloma",
     "age": 24,
     "origin": "Espagne",
@@ -1060,6 +1137,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/paloma/paloma-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/paloma/paloma-v2.png",
@@ -1068,6 +1146,7 @@
     ]
   },
   {
+    "id": 583,
     "name": "Luana",
     "age": 23,
     "origin": "Brésil",
@@ -1086,6 +1165,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/luana/luana-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/luana/luana-v2.png",
@@ -1094,6 +1174,7 @@
     ]
   },
   {
+    "id": 584,
     "name": "Taina",
     "age": 22,
     "origin": "Brésil",
@@ -1112,6 +1193,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/taina/taina-pool-brush.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/taina/taina-tanktop-skimmer.png",
@@ -1120,6 +1202,7 @@
     ]
   },
   {
+    "id": 585,
     "name": "Nasrin",
     "age": 22,
     "origin": "Iran",
@@ -1138,6 +1221,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nasrin/nasrin-v3-edit.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nasrin/nasrin-v4.png",
@@ -1148,6 +1232,7 @@
     ]
   },
   {
+    "id": 586,
     "name": "Roksolana",
     "age": 22,
     "origin": "Ukraine",
@@ -1166,6 +1251,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/roksolana/roksolana-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/roksolana/roksolana-v2.png",
@@ -1179,6 +1265,7 @@
     ]
   },
   {
+    "id": 587,
     "name": "Fadumo",
     "age": 23,
     "origin": "Somalie",
@@ -1197,6 +1284,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/fadumo/fadumo-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/fadumo/fadumo-v2.png",
@@ -1209,6 +1297,7 @@
     ]
   },
   {
+    "id": 588,
     "name": "Ligeia",
     "age": 24,
     "origin": "Grèce",
@@ -1227,6 +1316,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ligeia/ligeia-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ligeia/ligeia-v2.png",
@@ -1235,6 +1325,7 @@
     ]
   },
   {
+    "id": 589,
     "name": "Angele",
     "age": 22,
     "origin": "Côte d'Ivoire",
@@ -1253,6 +1344,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/angele/angele-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/angele/angele-v2.png",
@@ -1264,6 +1356,7 @@
     ]
   },
   {
+    "id": 590,
     "name": "Thandi",
     "age": 22,
     "origin": "Afrique du Sud",
@@ -1282,6 +1375,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/thandi/thandi-v1-cafe.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/thandi/thandi-v2-stone.png",
@@ -1290,6 +1384,7 @@
     ]
   },
   {
+    "id": 591,
     "name": "Moira",
     "age": 23,
     "origin": "Brésil",
@@ -1308,6 +1403,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/iara/iara-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/iara/iara-2.png",
@@ -1316,6 +1412,7 @@
     ]
   },
   {
+    "id": 592,
     "name": "Senna",
     "age": 23,
     "origin": "Somalie",
@@ -1334,6 +1431,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/senna/senna-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/senna/senna-v2.png",
@@ -1354,6 +1452,7 @@
     ]
   },
   {
+    "id": 593,
     "name": "Esra",
     "age": 25,
     "origin": "Turquie",
@@ -1372,6 +1471,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/esra/esra-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/esra/esra-v2.png",
@@ -1380,6 +1480,7 @@
     ]
   },
   {
+    "id": 594,
     "name": "Suyeon",
     "age": 24,
     "origin": "Corée du Sud",
@@ -1398,6 +1499,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/suyeon/suyeon-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/suyeon/suyeon-v2.png",
@@ -1406,6 +1508,7 @@
     ]
   },
   {
+    "id": 595,
     "name": "Dao",
     "age": 22,
     "origin": "Vietnam",
@@ -1424,6 +1527,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dao/dao-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/dao/dao-v2.png",
@@ -1432,6 +1536,7 @@
     ]
   },
   {
+    "id": 596,
     "name": "Nalini",
     "age": 24,
     "origin": "Inde",
@@ -1450,6 +1555,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nalini/nalini-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nalini/nalini-v2.png",
@@ -1458,6 +1564,7 @@
     ]
   },
   {
+    "id": 597,
     "name": "Oksana",
     "age": 23,
     "origin": "Ukraine",
@@ -1476,6 +1583,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/oksana/oksana-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/oksana/oksana-v2.png",
@@ -1484,6 +1592,7 @@
     ]
   },
   {
+    "id": 598,
     "name": "Tomiris",
     "age": 25,
     "origin": "Kazakhstan",
@@ -1502,6 +1611,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/tomiris/tomiris-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/tomiris/tomiris-v2.png",
@@ -1510,6 +1620,7 @@
     ]
   },
   {
+    "id": 599,
     "name": "Kana",
     "age": 22,
     "origin": "Japon",
@@ -1528,6 +1639,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kana/kana-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/kana/kana-v2.png",
@@ -1536,6 +1648,7 @@
     ]
   },
   {
+    "id": 600,
     "name": "Jiyeon",
     "age": 23,
     "origin": "Corée",
@@ -1554,6 +1667,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/jiyeon/jiyeon-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/jiyeon/jiyeon-v2.png",
@@ -1562,6 +1676,7 @@
     ]
   },
   {
+    "id": 601,
     "name": "Nicha",
     "age": 21,
     "origin": "Thaïlande",
@@ -1580,6 +1695,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nicha/nicha-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nicha/nicha-v2.png",
@@ -1588,6 +1704,7 @@
     ]
   },
   {
+    "id": 602,
     "name": "Sariyah",
     "age": 23,
     "origin": "Indonésie",
@@ -1606,6 +1723,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sariyah/sariyah-spa.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sariyah/sariyah-jardin-orchidee.png",
@@ -1614,6 +1732,7 @@
     ]
   },
   {
+    "id": 603,
     "name": "Linal",
     "age": 24,
     "origin": "Inde",
@@ -1632,6 +1751,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/linal/linal-spa-abhyanga.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/linal/linal-marche-epices.png",
@@ -1640,6 +1760,7 @@
     ]
   },
   {
+    "id": 604,
     "name": "Phawadi",
     "age": 22,
     "origin": "Thaïlande",
@@ -1658,6 +1779,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/phawadi/phawadi-spa-jasmin.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/phawadi/phawadi-rivieres-matin.png",
@@ -1666,6 +1788,7 @@
     ]
   },
   {
+    "id": 605,
     "name": "Ysolde",
     "age": 23,
     "origin": "Biélorussie",
@@ -1684,6 +1807,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ysolde/ysolde-balcony-dusk.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ysolde/ysolde-mirror-bathroom.png",
@@ -1691,6 +1815,7 @@
     ]
   },
   {
+    "id": 606,
     "name": "Zinhle",
     "age": 22,
     "origin": "Afrique du Sud",
@@ -1709,6 +1834,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/naledi/naledi-sheer-bathroom.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/naledi/naledi-mirror-lace.png",
@@ -1716,6 +1842,7 @@
     ]
   },
   {
+    "id": 607,
     "name": "Ynez",
     "age": 24,
     "origin": "Colombie",
@@ -1734,6 +1861,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ynez/ynez-bed-lace.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ynez/ynez-window-tshirt.png",
@@ -1741,6 +1869,7 @@
     ]
   },
   {
+    "id": 608,
     "name": "Mirembe",
     "age": 22,
     "origin": "Ouganda",
@@ -1759,6 +1888,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mirembe/mirembe-spa.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mirembe/mirembe-miroir.png",
@@ -1766,6 +1896,7 @@
     ]
   },
   {
+    "id": 609,
     "name": "Anneli",
     "age": 23,
     "origin": "Estonie",
@@ -1784,6 +1915,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/anneli/anneli-reception.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/anneli/anneli-lit.png",
@@ -1791,6 +1923,7 @@
     ]
   },
   {
+    "id": 610,
     "name": "Eleni",
     "age": 24,
     "origin": "Grèce",
@@ -1809,6 +1942,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/eleni/eleni-rooftop.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/eleni/eleni-balcon.png",
@@ -1816,6 +1950,7 @@
     ]
   },
   {
+    "id": 611,
     "name": "Seo-yeon",
     "age": 24,
     "origin": "Corée du Sud",
@@ -1834,6 +1969,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/seoyeon/seoyeon-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/seoyeon/seoyeon-2.png",
@@ -1841,6 +1977,7 @@
     ]
   },
   {
+    "id": 612,
     "name": "Camille",
     "age": 25,
     "origin": "France",
@@ -1859,6 +1996,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/camille/camille-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/camille/camille-2.png",
@@ -1866,6 +2004,7 @@
     ]
   },
   {
+    "id": 613,
     "name": "Haruka",
     "age": 23,
     "origin": "Japon",
@@ -1884,6 +2023,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/yuki/yuki-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/yuki/yuki-2.png",
@@ -1891,6 +2031,7 @@
     ]
   },
   {
+    "id": 614,
     "name": "Meiling",
     "age": 24,
     "origin": "Chine",
@@ -1909,6 +2050,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/meiling/meiling-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/meiling/meiling-2.png",
@@ -1916,6 +2058,7 @@
     ]
   },
   {
+    "id": 615,
     "name": "Salomé",
     "age": 25,
     "origin": "France",
@@ -1934,6 +2077,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/salome/salome-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/salome/salome-2.png",
@@ -1941,6 +2085,7 @@
     ]
   },
   {
+    "id": 616,
     "name": "Nalani",
     "age": 23,
     "origin": "Hawaï",
@@ -1959,6 +2104,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nalani/nalani-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nalani/nalani-v2.png",
@@ -1967,6 +2113,7 @@
     ]
   },
   {
+    "id": 617,
     "name": "Catalina",
     "age": 24,
     "origin": "Colombie",
@@ -1985,6 +2132,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/catalina/catalina-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/catalina/catalina-v2.png",
@@ -1993,6 +2141,7 @@
     ]
   },
   {
+    "id": 618,
     "name": "Rosalia",
     "age": 24,
     "origin": "Italie",
@@ -2011,6 +2160,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/rosalia/rosalia-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/rosalia/rosalia-v2.png",
@@ -2019,6 +2169,7 @@
     ]
   },
   {
+    "id": 619,
     "name": "Linnea",
     "age": 23,
     "origin": "Finlande",
@@ -2037,6 +2188,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aino/aino-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aino/aino-2.png",
@@ -2044,6 +2196,7 @@
     ]
   },
   {
+    "id": 620,
     "name": "Hekla",
     "age": 24,
     "origin": "Islande",
@@ -2062,6 +2215,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hekla/hekla-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/hekla/hekla-2.png",
@@ -2069,6 +2223,7 @@
     ]
   },
   {
+    "id": 621,
     "name": "Haewon",
     "age": 22,
     "origin": "Corée du Sud",
@@ -2087,6 +2242,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/haewon/haewon-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/haewon/haewon-2.png",
@@ -2094,6 +2250,7 @@
     ]
   },
   {
+    "id": 622,
     "name": "Jieun",
     "age": 22,
     "origin": "Corée du Sud",
@@ -2112,6 +2269,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/jieun/jieun-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/jieun/jieun-v2.png",
@@ -2119,6 +2277,7 @@
     ]
   },
   {
+    "id": 623,
     "name": "Liezel",
     "age": 26,
     "origin": "Philippines",
@@ -2137,6 +2296,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liezel/liezel-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liezel/liezel-2.png",
@@ -2145,6 +2305,7 @@
     ]
   },
   {
+    "id": 624,
     "name": "Mayaris",
     "age": 25,
     "origin": "Cuba",
@@ -2163,6 +2324,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mayaris/mayaris-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mayaris/mayaris-2.png",
@@ -2171,6 +2333,7 @@
     ]
   },
   {
+    "id": 625,
     "name": "Mika",
     "age": 23,
     "origin": "Taïwan",
@@ -2189,6 +2352,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mika/mika-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/mika/mika-v2.png",
@@ -2196,6 +2360,7 @@
     ]
   },
   {
+    "id": 626,
     "name": "Nika",
     "age": 24,
     "origin": "Géorgie",
@@ -2214,6 +2379,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nika/nika-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nika/nika-v2.png",
@@ -2221,6 +2387,7 @@
     ]
   },
   {
+    "id": 627,
     "name": "Lena",
     "age": 23,
     "origin": "Allemagne",
@@ -2239,6 +2406,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lena/lena-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/lena/lena-v2.png",
@@ -2246,6 +2414,7 @@
     ]
   },
   {
+    "id": 628,
     "name": "Ilinca",
     "age": 23,
     "origin": "Roumanie",
@@ -2264,6 +2433,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ilinca/ilinca-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/ilinca/ilinca-2.png",
@@ -2271,6 +2441,7 @@
     ]
   },
   {
+    "id": 629,
     "name": "Sahar",
     "age": 24,
     "origin": "Liban",
@@ -2289,6 +2460,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sahar/sahar-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/sahar/sahar-2.png",
@@ -2296,6 +2468,7 @@
     ]
   },
   {
+    "id": 630,
     "name": "Milagros",
     "age": 22,
     "origin": "Pérou",
@@ -2314,6 +2487,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/milagros/milagros-1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/milagros/milagros-2.png",
@@ -2321,6 +2495,7 @@
     ]
   },
   {
+    "id": 631,
     "name": "Roshan",
     "age": 25,
     "origin": "Iran",
@@ -2339,6 +2514,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/roshan/roshan-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/roshan/roshan-v2.png",
@@ -2346,6 +2522,7 @@
     ]
   },
   {
+    "id": 632,
     "name": "Carmela",
     "age": 24,
     "origin": "Italie",
@@ -2364,6 +2541,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/bianca/bianca-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/bianca/bianca-v2.png",
@@ -2371,6 +2549,7 @@
     ]
   },
   {
+    "id": 633,
     "name": "Khanyi",
     "age": 26,
     "origin": "Afrique du Sud",
@@ -2389,6 +2568,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zola/zola-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/zola/zola-v2.png",
@@ -2396,6 +2576,7 @@
     ]
   },
   {
+    "id": 638,
     "name": "Nessa",
     "age": 25,
     "origin": "Irlande",
@@ -2414,6 +2595,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nessa/nessa-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/nessa/nessa-v2.png",
@@ -2421,6 +2603,7 @@
     ]
   },
   {
+    "id": 639,
     "name": "Aveline",
     "age": 23,
     "origin": "France",
@@ -2439,6 +2622,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aveline/aveline-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aveline/aveline-v2.png",
@@ -2446,6 +2630,7 @@
     ]
   },
   {
+    "id": 640,
     "name": "Aysel",
     "age": 23,
     "origin": "Azerbaïdjan",
@@ -2464,6 +2649,7 @@
     "station": null,
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aysel/aysel-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/aysel/aysel-v2.png",
@@ -2471,6 +2657,7 @@
     ]
   },
   {
+    "id": 674,
     "name": "Liora",
     "age": 27,
     "origin": "Méditerranéenne",
@@ -2489,6 +2676,7 @@
     "station": "roomservice",
     "style": null,
     "collection": null,
+    "category": "room_service",
     "photos": [
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liora/liora-v1.png",
       "https://pub-a88b6eff97bc4ebb9c2158d3a1f98b4b.r2.dev/img/liora/liora-v2.png",
